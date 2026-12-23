@@ -599,10 +599,26 @@
             "vectorString": null
           },
           "range": ">=1.15.0 <1.20.0"
+        },
+        {
+          "source": 1254470,
+          "name": "axios",
+          "dependency": "axios",
+          "title": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+          "url": "https://github.com/advisories/GHSA-6746-99mh-37fc",
+          "severity": "high",
+          "cwe": [
+            "CWE-1321"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=1.7.6 <1.21.0"
         }
       ],
       "effects": [],
-      "range": "1.0.0 - 1.19.0",
+      "range": "1.0.0 - 1.20.0",
       "nodes": [
         "node_modules/axios"
       ],
